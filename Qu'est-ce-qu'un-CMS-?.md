@@ -2,4 +2,4 @@ Wordpress est un CMS, mais qu'est-ce que ça veut dire exactement ? Est-ce qu'il
 
 Voici un cours d'OpenClassrooms qui pourra vous éclairer sur la question :)
 
-[Découvrez les solutions CMS](https://openclassrooms.com/courses/3013691)
+* [Découvrez les solutions CMS](https://openclassrooms.com/courses/3013691)
