@@ -1,5 +1,3 @@
-# Comprendre internet
-
 Avant même de se lancer dans les rouages de Wordpress, il est important de comprendre ce qu’est internet, comment ça fonctionne et tout ce que ça implique. 
 
 Voici deux vidéos, une qui vous explique comment fonctionne internet et une d'Andrew Blum, journaliste et auteur du livre *Tubes: A Journey to the Center of the Internet*, qui vous montre ce qu'est internet physiquement (possibilité de mettre la vidéo en vostfr sur youtube). 
